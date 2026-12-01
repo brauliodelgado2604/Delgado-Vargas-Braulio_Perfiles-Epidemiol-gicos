@@ -1,1 +1,1 @@
-# Delgado-Vargas-Braulio_Perfiles-Epidemiol-gicos
+# Delgado-Vargas-Braulio_Perfiles-Epidemiologicos
